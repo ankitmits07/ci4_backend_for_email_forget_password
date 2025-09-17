@@ -1,0 +1,14 @@
+CRITICAL - 2025-09-16 09:41:22 --> TypeError: fsockopen(): Argument #2 ($port) must be of type int, string given
+[Method: POST, Route: email/send]
+in SYSTEMPATH\Email\Email.php on line 1910.
+ 1 SYSTEMPATH\Email\Email.php(1910): fsockopen('smtp.gmail.com', '587', null, null, 5)
+ 2 SYSTEMPATH\Email\Email.php(1818): CodeIgniter\Email\Email->SMTPConnect()
+ 3 SYSTEMPATH\Email\Email.php(1703): CodeIgniter\Email\Email->sendWithSmtp()
+ 4 SYSTEMPATH\Email\Email.php(1597): CodeIgniter\Email\Email->spoolEmail()
+ 5 APPPATH\Controllers\EmailController.php(21): CodeIgniter\Email\Email->send()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EmailController->send()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmailController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

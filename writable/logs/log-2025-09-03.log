@@ -1,0 +1,168 @@
+CRITICAL - 2025-09-03 08:05:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(28): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 08:10:10 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(22): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 08:12:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(22): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 08:16:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(22): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 08:16:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(22): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 08:16:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(22): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 08:43:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(22): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 09:05:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(23): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 09:11:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(21): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 09:11:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(21): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 09:11:18 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(21): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 09:11:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(21): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 09:20:26 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(26): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-03 09:25:04 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "users_list.php"
+[Method: GET, Route: first]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('users_list.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('users_list', [], true)
+ 3 APPPATH\Controllers\Home.php(49): view('users_list', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->first_page()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

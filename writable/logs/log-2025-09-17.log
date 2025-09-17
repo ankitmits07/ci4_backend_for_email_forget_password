@@ -1,0 +1,974 @@
+ERROR - 2025-09-17 07:31:48 --> mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist in D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `s...', 0)
+#1 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `s...')
+#2 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `s...')
+#3 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `s...', Array, false)
+#4 D:\New xampp\htdocs\Ci4_api_email\app\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\New xampp\htdocs\Ci4_api_email\app\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+#6 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(933): App\Controllers\Location->states()
+#7 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+#8 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\New xampp\htdocs\Ci4_api_email\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-09-17 07:31:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+[Method: GET, Route: location/states]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 2 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:31:48 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 4 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:31:48 --> [Caused by] mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 5 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-09-17 07:32:02 --> mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist in D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `s...', 0)
+#1 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `s...')
+#2 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `s...')
+#3 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `s...', Array, false)
+#4 D:\New xampp\htdocs\Ci4_api_email\app\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\New xampp\htdocs\Ci4_api_email\app\Controllers\location.php(22): App\Models\LocationModel->getStates(NULL)
+#6 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(933): App\Controllers\Location->states()
+#7 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+#8 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\New xampp\htdocs\Ci4_api_email\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-09-17 07:32:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+[Method: GET, Route: location/states]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL', [], false)
+ 2 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates(null)
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:32:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL', [], false)
+ 4 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates(null)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:32:02 --> [Caused by] mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` IS NULL', [], false)
+ 5 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates(null)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-09-17 07:33:28 --> mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist in D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `s...', 0)
+#1 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `s...')
+#2 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `s...')
+#3 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `s...', Array, false)
+#4 D:\New xampp\htdocs\Ci4_api_email\app\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\New xampp\htdocs\Ci4_api_email\app\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+#6 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(933): App\Controllers\Location->states()
+#7 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+#8 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\New xampp\htdocs\Ci4_api_email\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-09-17 07:33:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+[Method: GET, Route: location/states]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 2 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:33:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 4 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:33:28 --> [Caused by] mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 5 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-09-17 07:35:41 --> mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist in D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `s...', 0)
+#1 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `s...')
+#2 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `s...')
+#3 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `s...', Array, false)
+#4 D:\New xampp\htdocs\Ci4_api_email\app\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\New xampp\htdocs\Ci4_api_email\app\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+#6 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(933): App\Controllers\Location->states()
+#7 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+#8 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\New xampp\htdocs\Ci4_api_email\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-09-17 07:35:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+[Method: GET, Route: location/states]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 2 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:35:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 4 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 07:35:41 --> [Caused by] mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 5 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-09-17 10:45:56 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:56 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-77607b1a031sm19015047b3a.57 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-77607b1a031sm19015047b3a.57 - gsmtp
+
+ERROR - 2025-09-17 10:45:56 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:56 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-77607a47d7fsm18766330b3a.31 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-77607a47d7fsm18766330b3a.31 - gsmtp
+
+ERROR - 2025-09-17 10:45:56 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:56 --> 220 smtp.gmail.com ESMTP d9443c01a7336-25c37293ef1sm184542615ad.41 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-25c37293ef1sm184542615ad.41 - gsmtp
+
+ERROR - 2025-09-17 10:45:57 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:57 --> 220 smtp.gmail.com ESMTP 41be03b00d2f7-b54b5568a82sm12905420a12.34 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b54b5568a82sm12905420a12.34 - gsmtp
+
+ERROR - 2025-09-17 10:45:57 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:57 --> 220 smtp.gmail.com ESMTP d9443c01a7336-266018b6c00sm90495425ad.21 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-266018b6c00sm90495425ad.21 - gsmtp
+
+ERROR - 2025-09-17 10:45:58 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:58 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-77607b1917dsm18698413b3a.52 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-77607b1917dsm18698413b3a.52 - gsmtp
+
+ERROR - 2025-09-17 10:45:58 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:58 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-77607b17abfsm18650940b3a.64 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-77607b17abfsm18650940b3a.64 - gsmtp
+
+ERROR - 2025-09-17 10:45:58 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:45:58 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-7761af2e09dsm14558258b3a.76 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7761af2e09dsm14558258b3a.76 - gsmtp
+
+ERROR - 2025-09-17 10:51:09 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:09 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-776075fdd83sm18524019b3a.0 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-776075fdd83sm18524019b3a.0 - gsmtp
+
+ERROR - 2025-09-17 10:51:09 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:09 --> 220 smtp.gmail.com ESMTP 98e67ed59e1d1-32ed26c0ab9sm2148743a91.19 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-32ed26c0ab9sm2148743a91.19 - gsmtp
+
+ERROR - 2025-09-17 10:51:09 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:09 --> 220 smtp.gmail.com ESMTP d9443c01a7336-267da78c754sm41226515ad.51 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-267da78c754sm41226515ad.51 - gsmtp
+
+ERROR - 2025-09-17 10:51:10 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:10 --> 220 smtp.gmail.com ESMTP d9443c01a7336-2679423db7fsm73820625ad.70 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2679423db7fsm73820625ad.70 - gsmtp
+
+ERROR - 2025-09-17 10:51:10 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:10 --> 220 smtp.gmail.com ESMTP d9443c01a7336-261333a972dsm122669965ad.75 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-261333a972dsm122669965ad.75 - gsmtp
+
+ERROR - 2025-09-17 10:51:12 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:12 --> 220 smtp.gmail.com ESMTP d9443c01a7336-25f7073da58sm134156095ad.117 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-25f7073da58sm134156095ad.117 - gsmtp
+
+ERROR - 2025-09-17 10:51:12 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:12 --> 220 smtp.gmail.com ESMTP d9443c01a7336-26800f63a11sm20416365ad.84 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-26800f63a11sm20416365ad.84 - gsmtp
+
+ERROR - 2025-09-17 10:51:24 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 10:51:24 --> 220 smtp.gmail.com ESMTP 41be03b00d2f7-b54a398aa76sm16677554a12.44 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b54a398aa76sm16677554a12.44 - gsmtp
+
+ERROR - 2025-09-17 11:10:20 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:20 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-77607b1917dsm18763213b3a.52 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-77607b1917dsm18763213b3a.52 - gsmtp
+
+ERROR - 2025-09-17 11:10:21 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:21 --> 220 smtp.gmail.com ESMTP d9443c01a7336-267b0bbab01sm62657455ad.116 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-267b0bbab01sm62657455ad.116 - gsmtp
+
+ERROR - 2025-09-17 11:10:21 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:21 --> 220 smtp.gmail.com ESMTP d9443c01a7336-2680cc560e1sm17211455ad.143 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2680cc560e1sm17211455ad.143 - gsmtp
+
+ERROR - 2025-09-17 11:10:21 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:21 --> 220 smtp.gmail.com ESMTP d9443c01a7336-267b71f6d4csm58120145ad.124 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-267b71f6d4csm58120145ad.124 - gsmtp
+
+ERROR - 2025-09-17 11:10:21 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:21 --> 220 smtp.gmail.com ESMTP d9443c01a7336-2679423db74sm74157195ad.77 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2679423db74sm74157195ad.77 - gsmtp
+
+ERROR - 2025-09-17 11:10:21 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:21 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-77614f3c244sm15404593b3a.79 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-77614f3c244sm15404593b3a.79 - gsmtp
+
+ERROR - 2025-09-17 11:10:23 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:23 --> 220 smtp.gmail.com ESMTP 98e67ed59e1d1-33046926f6esm770421a91.4 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-33046926f6esm770421a91.4 - gsmtp
+
+ERROR - 2025-09-17 11:10:23 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2025-09-17 11:10:23 --> 220 smtp.gmail.com ESMTP d2e1a72fcca58-7760793bc77sm18189564b3a.4 - gsmtp
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+starttls: 220 2.0.0 Ready to start TLS
+
+hello: 250-smtp.gmail.com at your service, [2405:201:3007:e1aa:5ba:8e72:12ab:bef]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+Failed to authenticate password. Error: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7760793bc77sm18189564b3a.4 - gsmtp
+
+ERROR - 2025-09-17 11:24:04 --> mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist in D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\New xampp\htdocs\Ci4_api_email\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `s...', 0)
+#1 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `s...')
+#2 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `s...')
+#3 D:\New xampp\htdocs\Ci4_api_email\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `s...', Array, false)
+#4 D:\New xampp\htdocs\Ci4_api_email\app\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\New xampp\htdocs\Ci4_api_email\app\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+#6 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(933): App\Controllers\Location->states()
+#7 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+#8 D:\New xampp\htdocs\Ci4_api_email\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 D:\New xampp\htdocs\Ci4_api_email\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\New xampp\htdocs\Ci4_api_email\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-09-17 11:24:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+[Method: GET, Route: location/states]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 2 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 11:24:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 4 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-17 11:24:04 --> [Caused by] mysqli_sql_exception: Table 'contact_db.state_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `state_name`, `country_id`
+FROM `state_master`
+WHERE `country_id` = :country_id:', [...], false)
+ 5 APPPATH\Models\LocationModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\location.php(22): App\Models\LocationModel->getStates('1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Location->states()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Location))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(68): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
