@@ -10,16 +10,6 @@ use CodeIgniter\Validation\StrictRules\Rules;
 
 class Validation extends BaseConfig
 {
-    // --------------------------------------------------------------------
-    // Setup
-    // --------------------------------------------------------------------
-
-    /**
-     * Stores the classes that contain the
-     * rules that are available.
-     *
-     * @var list<string>
-     */
     public array $ruleSets = [
         Rules::class,
         FormatRules::class,
@@ -27,22 +17,10 @@ class Validation extends BaseConfig
         CreditCardRules::class,
     ];
 
-    /**
-     * Specifies the views that are used to display the
-     * errors.
-     *
-     * @var array<string, string>
-     */
     public array $templates = [
         'list'   => 'CodeIgniter\Validation\Views\list',
         'single' => 'CodeIgniter\Validation\Views\single',
     ];
-
-    // --------------------------------------------------------------------
-    // Rules
-    // --------------------------------------------------------------------
-
-
 
     public $signup = [
         'name'     => 'required|min_length[3]',
@@ -59,15 +37,16 @@ class Validation extends BaseConfig
         'currentPassword' => 'required|min_length[8]',
         'newPassword'     => 'required|min_length[8]|differs[currentPassword]'
     ];
+    
     public $contactUs = [
-    'name'    => 'required|min_length[2]',
-    'email'   => 'required|valid_email',
-    'subject' => 'required|min_length[3]',
-    'message' => 'required|min_length[5]'
-];
-public $resetPassword = [
-    'token' => 'required',
-    'newPassword' => 'required|min_length[8]|differs[currentPassword]' 
-];
-
+        'name'    => 'required|min_length[2]',
+        'subject' => 'required|min_length[3]',
+        'gmail'   => 'required|valid_email',
+        'message' => 'required|min_length[5]'
+    ];
+    
+    public $resetPassword = [
+        'token' => 'required',
+        'newPassword' => 'required|min_length[8]'
+    ];
 }
