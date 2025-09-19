@@ -11,6 +11,7 @@ class UserController extends BaseController
     public function register()
     {
         try {
+            
             $rules = config('Validation')->signup;
 
             if (!$this->validate($rules)) {
@@ -37,7 +38,20 @@ class UserController extends BaseController
     }
 
     public function forgotPassword()
-    {
+    { 
+        //from here to ....
+        $throttler = \Config\Services::throttler();
+
+    
+    $email = $this->request->getVar('email');
+
+    $allowed = $throttler->check(md5($email), 1, MINUTE);
+
+    if (!$allowed) {
+        return $this->failTooManyRequests('Too many requests. Please try again in a minute.');
+    }
+    //till here is added for throttling
+
         try {
             $email = $this->request->getVar('email');
             $userModel = new UserModel();
@@ -48,7 +62,7 @@ class UserController extends BaseController
                                       ->setJSON(['message' => 'Email not found']);
             }
 
-            $token = bin2hex(random_bytes(16));
+            $token = bin2hex(random_bytes(4));
             $expires = date('Y-m-d H:i:s', strtotime('+1 hour'));
 
             $userModel->update($user['id'], [
